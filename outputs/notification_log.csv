@@ -178,3 +178,4 @@ date,kind,grade,fired,channel,n_recipients,n_failed,suppressed_reason
 2026-11-28,signal,⚪ 중립,,dryrun,,,no_market_data
 2026-11-29,signal,⚪ 중립,,dryrun,,,no_market_data
 2026-12-01,signal,⚪ 관망,tone_shift,dryrun,,,no_market_data
+2026-12-02,signal,🟢 정합,,dryrun,,,grade_not_actionable
