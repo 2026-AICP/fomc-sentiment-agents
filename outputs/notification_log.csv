@@ -208,3 +208,4 @@ date,kind,grade,fired,channel,n_recipients,n_failed,suppressed_reason
 2026-12-28,signal,⚪ 중립,,dryrun,,,grade_not_actionable
 2026-12-29,signal,⚪ 관망,tone_shift,dryrun,,,grade_not_actionable
 2026-12-30,signal,⚪ 관망,tone_shift;divergence;tone_vs_vix,dryrun,,,grade_not_actionable
+2026-12-31,signal,⚪ 관망,tone_shift,dryrun,,,grade_not_actionable
