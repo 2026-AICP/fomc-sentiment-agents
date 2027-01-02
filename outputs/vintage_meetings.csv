@@ -370,3 +370,4 @@ as_of,date,statement,minutes,presser,combined,grade,fired,n_axes
 2026-12-30,2026-12-29,,,,2.23438,⚪ 관망,tone_shift,0
 2026-12-31,2026-12-30,,,,0.774448,⚪ 관망,tone_shift;divergence;tone_vs_vix,0
 2027-01-01,2026-12-31,,,,-0.186517,⚪ 관망,tone_shift,0
+2027-01-02,2027-01-01,,,,1.76262,⚪ 관망,tone_shift,0
